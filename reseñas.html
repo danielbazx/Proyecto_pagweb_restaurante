@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Opiniones y Reseñas</title>
+    <link rel="stylesheet" href="css/opiones.css">
+    <link rel="stylesheet" href="globil.css">
+</head>
+
+<body>
+    <div class="encabezado">
+        <h1>Opiniones y Reseñas</h1>
+        <div class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="menu.html">Menú</a>
+            <a href="Reservaciones.html">Reservaciones</a>
+            <a href="pedidos.html">Pedidos</a>
+        </div>
+    </div>
+    <main>
+       <section class="lista-reseñas">
+      <h2>Lo que dicen nuestros comensales</h2>
+      <div class="reseñas" id="contenedorReseñas">
+        <!-- Las reseñas se cargarán aquí dinámicamente -->
+      </div>
+    </section>
+
+    <button class="new-reseña" aria-label="Agregar nueva reseña" title="Agregar reseña">+</button>
+  </main>
+
+  <div id="modalReseña" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-contenido">
+      <h3>Escribe tu reseña</h3>
+      <input type="text" id="inputNombre" placeholder="Tu nombre" required />
+      <textarea id="inputComentario" placeholder="Tu comentario..." required></textarea>
+      <label for="inputEstrellas">Calificación (1-5):</label>
+      <input type="number" id="inputEstrellas" min="1" max="5" required />
+      <div class="botones-modal">
+        <button id="btnEnviarReseña">Enviar</button>
+        <button id="btnCancelarReseña">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="scriptRESENAS.js" defer></script>
+</body>
+</html>

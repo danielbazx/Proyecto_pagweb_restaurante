@@ -1,0 +1,51 @@
+/* === Tipografía Global === */
+body, h1, h2, h3, h4, h5, h6, p, a, li, input, button, textarea, select, label {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* === Paleta de Colores Global === */
+
+/* Color vino */
+.color-vino,
+.inicio,
+.pie_carta,
+.btn-primary,
+.btn-confirmar,
+.btn-new-review,
+.order-btn,
+.btn,
+.header-main,
+.sidebar a:hover,
+.sidebar a:focus,
+.review-user,
+.review-rating,
+.calificacion,
+.reservation-form-container h2,
+.reserva-form h2,
+.order-price,
+.precio p,
+.btn-personas.selected,
+.btn-personas:hover,
+.btn-personas:focus,
+.card-footer,
+.pie_carta, 
+body.menu_body,
+.toggle-btn,
+.nav_res,
+.encabezado
+{
+  background-color: #800020 !important;
+  color: white !important;
+}
+
+/* Color blanco (si aplica a fondos o letras) */
+.fondo-blanco,
+.card,
+.form-container,
+.reviews-container,
+.order-list,
+.reservation-form-container,
+.contact-info {
+  background-color: white !important;
+  color: #222 !important;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservaciones - Savoré</title>
+  <link rel="stylesheet" href="css/stylesRESERVS.css" />
+  <link rel="stylesheet" href="globil.css" />
+</head>
+<div id="modalConfirmacion" class="modal">
+  <div class="modal-contenido">
+    <h3>¿Desea confirmar su reservación?</h3>
+    <div id="resumenReserva"></div>
+    <div class="botones-modal">
+      <button id="btnConfirmar">Sí</button>
+      <button id="btnCancelar">No</button>
+    </div>
+  </div>
+</div>
+<body>
+  <header>
+    <nav class="nav_res">
+      <h1>Savoré Reservaciones</h1>
+      <ul class="iconosnav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+        <li><a href="reseñas.html">Opiniones</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="reserva-form">
+      <h2>Reservación</h2>
+      <form id="formReserva">
+        <div class="input-contenedor">
+          <input type="text" placeholder="Ingrese nombre y apellido" name="nombre" required />
+          <input type="tel" placeholder="Ingrese número de teléfono" name="telefono" required />
+        </div>
+        <input type="email" placeholder="Ingrese correo electrónico" name="email" required />
+        <input type="hidden" name="personas" id="numPersonas" required />
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+
+        <div class="personas">
+          <p>Número de personas</p>
+          <div class="btn-group">
+            <button type="button" class="btn-personas">1</button>
+            <button type="button" class="btn-personas">2</button>
+            <button type="button" class="btn-personas">3</button>
+            <button type="button" class="btn-personas">4</button>
+            <button type="button" class="btn-personas">5</button>
+          </div>
+        </div>
+
+        <p>Fecha y hora de reservación:</p>
+        <input type="datetime-local" name="fecha" required />
+
+        <button type="submit" class="btn-confirmar">Confirmar Reservación</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="scriptRESERVS.js"></script>
+</body>
+</html>

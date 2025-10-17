@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savoré Menu</title>
+  <link rel="stylesheet" href="globil.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+</head>
+<body class="menu_body">
+  <header class="barranav">
+    <div class="logo">Savoré Menu</div>
+    <nav>
+      <ul>
+        <li>
+          <div class="buscador-container">
+            <input type="text" id="buscador" placeholder="Buscar platos..." />
+            <div id="resultados-busqueda" class="resultados oculto"></div>
+          </div>
+        </li>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Reservaciones.html">Reservaciones</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+        <li><a href="reseñas.html">Opiniones</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <div class="barralat" id="sidebar">
+    <ul>
+      <li><a href="#entradas">Entradas</a></li>
+      <li><a href="#platos">Platos fuertes</a></li>
+      <li><a href="#postres">Postres</a></li>
+      <li><a href="#bebidas">Bebidas</a></li>
+    </ul>
+  </div>
+
+  <button class="toggle-btn" id="toggleBtn">☰</button>
+
+  <main class="contenido">
+    <!-- CONTENIDO DE CATEGORIAS CON CAJAS -->
+    <section id="entradas" class="categoria">
+      <h2>Entradas</h2>
+      <div class="contenedor">
+        <a href="DetallePlato.html?plato=carpaccio" class="card">
+          <img src="imagenes/Carpaccio.png" alt="Carpaccio" />
+          <div class="info">
+            <div class="nombre">Carpaccio</div>
+            <div class="descripcion">Delgadas láminas de carne con parmesano y rúcula.</div>
+            <div class="precio">$8</div>
+          </div>
+        </a>
+        <a href="DetallePlato.html?plato=bruschetta" class="card">
+          <img src="imagenes/Bruschetta.png" alt="Bruschetta" />
+          <div class="info">
+            <div class="nombre">Bruschetta</div>
+            <div class="descripcion">Pan tostado con tomate fresco y albahaca.</div>
+            <div class="precio">$6</div>
+          </div>
+        </a>
+        <a href="DetallePlato.html?plato=fritto-misto" class="card">
+          <img src="imagenes/Fritto misto.png" alt="Fritto misto" />
+          <div class="info">
+            <div class="nombre">Fritto misto</div>
+            <div class="descripcion">Mariscos y vegetales crujientes.</div>
+            <div class="precio">$10</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="platos" class="categoria">
+      <h2>Platos fuertes</h2>
+      <div class="contenedor">
+        <a href="DetallePlato.html?plato=lasagna-carne" class="card">
+          <img src="imagenes/lasaña.png" alt="Lasaña" />
+          <div class="info">
+            <div class="nombre">Lasaña de carne</div>
+            <div class="descripcion">Capas de pasta con carne y quesos horneados.</div>
+            <div class="precio">$11</div>
+          </div>
+        </a>
+        <a href="DetallePlato.html?plato=saltimbocca" class="card">
+          <img src="imagenes/saltimboca.png" alt="Saltimbocca" />
+          <div class="info">
+            <div class="nombre">Saltimbocca</div>
+            <div class="descripcion">Ternera con jamón y salvia.</div>
+            <div class="precio">$12</div>
+          </div>
+        </a>
+        <a href="DetallePlato.html?plato=bistecca" class="card">
+          <img src="imagenes/Bistecca.png" alt="Bistecca" />
+          <div class="info">
+            <div class="nombre">Bistecca alla Fiorentina</div>
+            <div class="descripcion">Gran corte a la parrilla al punto.</div>
+            <div class="precio">$18</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="postres" class="categoria">
+      <h2>Postres</h2>
+      <div class="contenedor">
+        <a href="DetallePlato.html?plato=panna-cotta" class="card">
+          <img src="imagenes/panna.png" alt="Panna Cotta" />
+          <div class="info">
+            <div class="nombre">Panna Cotta</div>
+            <div class="descripcion">Postre suave con salsa de frutas rojas.</div>
+            <div class="precio">$4</div>
+          </div>
+        </a>
+        <a href="DetallePlato.html?plato=helado" class="card">
+          <img src="imagenes/Helado.png" alt="Helado" />
+          <div class="info">
+            <div class="nombre">Helado</div>
+            <div class="descripcion">Textura cremosa y sabores italianos.</div>
+            <div class="precio">$3</div>
+          </div>
+        </a>
+        <a href="DetallePlato.html?plato=tiramisu" class="card">
+          <img src="imagenes/tiramisu.png" alt="Tiramisú" />
+          <div class="info">
+            <div class="nombre">Tiramisú</div>
+            <div class="descripcion">Cremoso bizcocho de café y mascarpone.</div>
+            <div class="precio">$5</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="bebidas" class="categoria">
+      <h2>Bebidas</h2>
+      <div class="contenedor">
+        <a href="DetallePlato.html?plato=limonada" class="card">
+          <img src="imagenes/limonada .png" alt="Limonada" />
+          <div class="info">
+            <div class="nombre">Limonada</div>
+            <div class="descripcion">Cítrica, natural y refrescante.</div>
+            <div class="precio">$1</div>
+          </div>
+        </a>
+        <a href="DetallePlato.html?plato=sodas" class="card">
+          <img src="imagenes/sodas.png" alt="Sodas" />
+          <div class="info">
+            <div class="nombre">Sodas</div>
+            <div class="descripcion">Burbujas en variedad de sabores.</div>
+            <div class="precio">$1</div>
+          </div>
+        </a>
+        <a href="DetallePlato.html?plato=capuccino" class="card">
+          <img src="imagenes/Capuccino.png" alt="Capuccino" />
+          <div class="info">
+            <div class="nombre">Capuccino</div>
+            <div class="descripcion">Espresso con espuma de leche.</div>
+            <div class="precio">$2</div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="JS/menu.js"></script>
+  <script src="JS/buscador.js"></script>
+</body>
+</html>
+
+

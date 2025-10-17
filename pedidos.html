@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pedidos</title>
+    <link rel="stylesheet" href="css/estilos_ped.css">
+    <link rel="stylesheet" href="globil.css">
+</head>
+
+<body>
+    <div class="encabezado">
+        <h1>Savore Pedidos</h1>
+        <div class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="menu.html">Menú</a>
+            <a href="Reservaciones.html">Reservaciones</a>
+            <a href="reseñas.html">Opiniones</a>
+        </div>
+    </div>
+    <div class="main">
+        <div class="titulo">
+            <p>Productos en la orden</p>
+        </div>
+
+        <div class="botones">
+            <button id="btn_retirar" class="btn">Retirar</button>
+            <button id="btn_domicilio" class="btn">Domicilio</button>
+        </div>
+        <div class="titulo">Pago</div>
+        <div class="resumen">
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <span>$20</span>
+            </div>
+            <div class="IVA">
+                <span>IVA</span>
+                <span>$2.50</span>
+            </div>
+            <div class="total">
+                <span>Total</span>
+                <span>$22.50</span>
+            </div>
+        </div>
+        <div class="metodos">
+            <div class="opciones">
+                <input type="radio" name="pago" id="efectivo">
+                <p>Efectivo</p>
+            </div>
+            <div class="opciones">
+                <input type="radio" name="pago" id="tarjeta">
+                <p>Crédito/Débito</p>
+            </div>
+            <div class="confirmar-pedido">
+                <button class="btn" onclick="enviarPedido()">Confirmar pedido</button>
+            </div>
+        </div>
+    </div>
+    <script src="pedidos.js" defer></script>
+    <script>
+        const btnRetirar = document.querySelector("#btn_retirar");
+        const btnDomicilio = document.querySelector("#btn_domicilio");
+
+        btnRetirar.addEventListener("click", () => {
+            const yaSeleccionado = btnRetirar.classList.contains("selected");
+            btnRetirar.classList.toggle("selected", !yaSeleccionado);
+            btnDomicilio.classList.remove("selected");
+        });
+
+        btnDomicilio.addEventListener("click", () => {
+            const yaSeleccionado = btnDomicilio.classList.contains("selected");
+            btnDomicilio.classList.toggle("selected", !yaSeleccionado);
+            btnRetirar.classList.remove("selected");
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalle del Plato</title>
+  <link rel="stylesheet" href="globil.css" />
+  <link rel="stylesheet" href="css/DetallePlato.css" />
+
+
+</head>
+<body>
+  <header class="barranav">
+    <a href="#" class="atras" onclick="window.history.back();">&larr; Detalle del Plato</a>
+    <nav class="iconosnav">
+      <a href="index.html">Inicio</a>
+      <a href="Reservaciones.html">Reservaciones</a>
+      <a href="pedidos.html">Pedidos</a>
+      <a href="reseñas.html">Opiniones</a>
+    </nav>
+  </header>
+
+  <main class="detalles-contenedor">
+    <div class="info">
+      <h1 id="plato-nombre"></h1>
+      <p id="plato-descripcion"></p>
+      <p class="precio" id="plato-precio"></p>
+
+      <div class="acciones">
+        <button class="boton-orden">Añadir a la orden</button>
+        <div class="cantidad">
+          <button onclick="cambiarCantidad(-1)">-</button>
+          <p id="cantidad">1</p>
+          <button onclick="cambiarCantidad(1)">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="imagen">
+      <img id="plato-imagen" src="" alt="Imagen del plato" width="700px"/>
+    </div>
+  </main>
+  <script>
+    function cambiarCantidad(cambio) {
+  const cantidadElem = document.getElementById('cantidad');
+  let cantidad = parseInt(cantidadElem.textContent);
+
+  cantidad += cambio;
+  if (cantidad < 1) cantidad = 1;  // evitar que sea menos que 1
+
+  cantidadElem.textContent = cantidad;
+}
+  </script>
+
+  <script src="JS/DetallePlato.js"></script>
+</body>
+</html>
